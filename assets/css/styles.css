@@ -326,3 +326,9 @@ body[data-cms-page="services"] .cms-service-media .cms-card-image{
   opacity: 0 !important;
   pointer-events: none !important;
 }
+
+/* Free-trial form (trial.html) */
+.contact-form label.check-row{display:flex;gap:10px;align-items:flex-start;font-weight:500}
+.contact-form label.check-row input{width:auto;margin-top:4px}
+.form-status[data-state="error"]{color:#b42318;font-weight:700}
+.form-status[data-state="success"]{color:#1f7a3f;font-weight:700}
