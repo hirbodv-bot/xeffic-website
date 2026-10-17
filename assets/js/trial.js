@@ -29,7 +29,7 @@
       form.reset();
       say(reply.message || 'Thank you. We will be in touch by email.', 'success');
     } catch (error) {
-      say(error.message + ' If this keeps happening, email hello@xeffic.com.', 'error');
+      say(error.message + ' If this keeps happening, email Hirbod@xeffic.com.', 'error');
     } finally {
       button.disabled = false;
       if (window.turnstile) window.turnstile.reset();  // a token can be used once
