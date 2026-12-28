@@ -12,8 +12,8 @@
       "hide_section": false,
       "title": "Find missing details in drawings before you quote.",
       "text": "For UK machining and fabrication companies. Send us a request for quotation (RFQ) and we show you what is missing, what does not match, and what to ask your customer.",
-      "image": "/media/hero-woman.webp",
-      "image_alt": "Engineering professional working with a laptop and looking toward the Xeffic message",
+      "image": "/assets/img/hero-drawing-check.webp",
+      "image_alt": "Made-up drawing of a mounting bracket. Quantity is found, material and tolerance are missing, and the finish does not match the email.",
       "eyebrow": "RFQ AND DRAWING CHECKS",
       "button_1_text": "Send one RFQ for a free check",
       "button_1_url": "contact.html"
