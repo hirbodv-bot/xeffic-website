@@ -7,19 +7,19 @@
   "sections": [
     {
       "id": "hero",
-      "label": "Tell us the engineering problem.",
+      "label": "Send one RFQ for a free check.",
       "hide_section": false,
       "eyebrow": "CONTACT",
-      "title": "Tell us the engineering problem.",
-      "text": "A short description of the challenge, decision or opportunity is enough to start.",
+      "title": "Send one RFQ for a free check.",
+      "text": "Tell us what you make and what the RFQ is for. We will reply and explain how to send the files.",
       "image_position": "center"
     },
     {
       "id": "start-a-conversation",
-      "label": "Start a conversation",
+      "label": "Before you send files",
       "hide_section": false,
-      "title": "Start a conversation",
-      "text": "For consultancy, research collaboration, technical feasibility or partnership enquiries:",
+      "title": "Before you send files",
+      "text": "Please choose an old RFQ that is not confidential. You can also email:",
       "image_position": "center"
     }
   ]

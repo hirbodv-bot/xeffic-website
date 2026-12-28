@@ -1,137 +1,61 @@
 {
   "page_label": "Homepage",
   "seo": {
-    "title": "Engineering RFQ Review & Manufacturing AI | Xeffic",
-    "description": "Xeffic helps engineering and manufacturing teams review RFQs, drawings and specifications, identify missing or conflicting information, prepare clarifications and accelerate quotation workflows.",
-    "og_image": "/media/06-river-sensor-network-2.png"
+    "title": "Find missing details in drawings before you quote | Xeffic",
+    "description": "Xeffic checks RFQs and drawings for UK machining and fabrication companies. See what is missing, what does not match and what to ask your customer before you quote.",
+    "og_image": "/assets/img/xeffic-logo-dark.png"
   },
   "sections": [
     {
       "id": "hero",
-      "label": "Review engineering RFQs, drawings and specifications with greater speed and traceability.",
+      "label": "Main headline",
       "hide_section": false,
-      "title": "Review engineering RFQs, drawings and specifications with greater speed and traceability.",
-      "text": "Xeffic helps engineering and manufacturing teams structure incoming RFQ packages, extract key requirements, flag missing or conflicting information and prepare clarification points for engineer review.",
+      "title": "Find missing details in drawings before you quote.",
+      "text": "For UK machining and fabrication companies. Send us an RFQ and we show you what is missing, what does not match, and what to ask your customer.",
       "image": "/media/hero-woman.webp",
       "image_alt": "Engineering professional working with a laptop and looking toward the Xeffic message",
-      "gallery": [
-        "/media/03-design-optimisation-prototypes-1.jpg",
-        "/media/07-urban-infrastructure-risk.png",
-        "/media/01-engineering-knowledge-assistant.png"
-      ],
-      "items": [
-        {
-          "hide_item": false
-        }
-      ]
+      "eyebrow": "RFQ AND DRAWING CHECKS",
+      "button_1_text": "Send one RFQ for a free check",
+      "button_1_url": "contact.html"
     },
     {
       "id": "what-we-do",
-      "label": "Engineering intelligence for RFQs, industrial systems and infrastructure.",
+      "label": "What you get",
       "hide_section": false,
-      "eyebrow": "WHAT WE DO",
-      "title": "Engineering intelligence for RFQs, industrial systems and infrastructure.",
-      "text": "Start with document-heavy engineering workflows where time, consistency and traceability matter.",
+      "eyebrow": "WHAT YOU GET",
+      "title": "A clear list before you price the job.",
+      "text": "Each point shows where it came from, so your estimator can check it quickly.",
       "cards": [
         {
           "id": "what-we-do-card-1",
-          "label": "RFQ & Drawing Review",
+          "label": "What is missing",
           "hide_card": false,
-          "title": "RFQ & Drawing Review",
-          "text": "Review RFQs, drawings and specifications together; structure requirements, surface discrepancies and prepare clarification points.",
-          "link_label": "Explore RFQ Review →",
-          "link_url": "rfq-review.html"
+          "title": "What is missing",
+          "text": "Material, tolerance, finish, quantity or revision that the documents do not give."
         },
         {
           "id": "what-we-do-card-2",
-          "label": "Engineering Simulation",
+          "label": "What does not match",
           "hide_card": false,
-          "title": "Engineering Simulation",
-          "text": "FEA, CFD, thermal and multidisciplinary analysis to investigate performance, failure modes and design opportunities.",
-          "link_label": "Learn more →",
-          "link_url": "services.html#simulation"
+          "title": "What does not match",
+          "text": "For example, the email says 50 parts and the drawing says 500."
         },
         {
           "id": "what-we-do-card-3",
-          "label": "Flood AI",
+          "label": "What to ask",
           "hide_card": false,
-          "title": "Flood AI",
-          "text": "AI-assisted flood intelligence combining environmental data, sensor information and engineering context for faster risk screening and decision support.",
-          "link_label": "Learn more →",
-          "link_url": "services.html#flood-ai"
-        }
-      ]
-    },
-    {
-      "id": "engineering-depth-without-unnecessary-complexity",
-      "label": "Engineering depth without unnecessary complexity.",
-      "hide_section": false,
-      "title": "Engineering depth without unnecessary complexity.",
-      "items": [
-        {
-          "id": "engineering-depth-without-unnecessary-complexity-item-1",
-          "hide_item": false,
-          "title": "01",
-          "text": "Understand the physics before automating the decision."
-        },
-        {
-          "id": "engineering-depth-without-unnecessary-complexity-item-2",
-          "hide_item": false,
-          "title": "02",
-          "text": "Use AI where it adds speed, insight or scale—not as decoration."
-        },
-        {
-          "id": "engineering-depth-without-unnecessary-complexity-item-3",
-          "hide_item": false,
-          "title": "03",
-          "text": "Build evidence through modelling, testing and transparent assumptions."
-        },
-        {
-          "id": "engineering-depth-without-unnecessary-complexity-item-4",
-          "hide_item": false,
-          "title": "04",
-          "text": "Design outputs that can be used by engineers, operators and decision-makers."
-        }
-      ]
-    },
-    {
-      "id": "from-flood-intelligence-to-industrial-heat-recov",
-      "label": "From flood intelligence to industrial heat recovery.",
-      "hide_section": false,
-      "title": "From flood intelligence to industrial heat recovery.",
-      "text": "Our current focus spans infrastructure risk, sustainable industrial systems and engineering product development.",
-      "items": [
-        {
-          "id": "from-flood-intelligence-to-industrial-heat-recov-item-1",
-          "hide_item": false,
-          "title": "Flood detection & forecasting workflows",
-          "text": "AI"
-        },
-        {
-          "id": "from-flood-intelligence-to-industrial-heat-recov-item-2",
-          "hide_item": false,
-          "title": "Industrial waste-heat recovery concepts",
-          "text": "THERMAL"
-        },
-        {
-          "id": "from-flood-intelligence-to-industrial-heat-recov-item-3",
-          "hide_item": false,
-          "title": "FEA / CFD / multiphysics analysis",
-          "text": "CAE"
-        },
-        {
-          "id": "from-flood-intelligence-to-industrial-heat-recov-item-4",
-          "hide_item": false,
-          "title": "Applied research and technical validation",
-          "text": "R&D"
+          "title": "What to ask",
+          "text": "Clear questions you can send to your customer before you price the job."
         }
       ]
     },
     {
       "id": "cta",
-      "label": "Have an engineering challenge that needs a sharper approach?",
+      "label": "Your first RFQ check is free.",
       "hide_section": false,
-      "title": "Have an engineering challenge that needs a sharper approach?"
+      "title": "Your first RFQ check is free.",
+      "button_1_text": "Send one RFQ for a free check",
+      "button_1_url": "contact.html"
     }
   ]
 }

@@ -2,7 +2,7 @@
   "email": "info@xeffic.com",
   "form_endpoint": "https://formspree.io/f/mppzyzvd",
   "linkedin_url": "https://www.linkedin.com/company/146267292/",
-  "footer_text": "Engineering intelligence for safer infrastructure, efficient industry and better decisions.",
+  "footer_text": "RFQ and drawing checks for UK machining and fabrication companies.",
   "logo_light": "/media/xeffic-logo-light.png",
   "logo_dark": "/media/xeffic-logo-dark.png",
   "favicon": "/media/favicon.png",
@@ -53,6 +53,10 @@
     {
       "title": "Explore",
       "links": [
+        {
+          "label": "RFQ check",
+          "url": "rfq-review.html"
+        },
         {
           "label": "Services",
           "url": "services.html"

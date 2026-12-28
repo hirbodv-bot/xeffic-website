@@ -93,4 +93,17 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  // Home page video: shown only when a YouTube video ID is set, loaded only when played.
+  const video = document.getElementById('video');
+  const videoId = video ? (video.dataset.youtubeId || '').trim() : '';
+  if (/^[A-Za-z0-9_-]{11}$/.test(videoId)) {
+    video.hidden = false;
+    video.querySelector('button').addEventListener('click', e => {
+      const frame = document.createElement('iframe');
+      frame.src = `https://www.youtube-nocookie.com/embed/${videoId}?autoplay=1`;
+      frame.title = 'Can you spot 3 problems in this RFQ?';
+      frame.allow = 'autoplay; encrypted-media; fullscreen';
+      e.currentTarget.replaceWith(frame);
+    });
+  }
 });
