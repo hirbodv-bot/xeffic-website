@@ -50,6 +50,34 @@
       ]
     },
     {
+      "id": "more-help",
+      "label": "Need more than an RFQ check?",
+      "hide_section": false,
+      "eyebrow": "MORE WAYS WE CAN HELP",
+      "title": "Need more than an RFQ check?",
+      "text": "Start with one small job. We agree the work and the price with you first.",
+      "cards": [
+        {
+          "id": "more-help-card-1",
+          "label": "Quoting paperwork",
+          "hide_card": false,
+          "title": "Quoting paperwork",
+          "text": "We set up a simple system around the way you already work. RFQ details go into your own spreadsheet, and questions for your customer are drafted for you to check.",
+          "link_label": "Ask about quoting paperwork →",
+          "link_url": "contact.html"
+        },
+        {
+          "id": "more-help-card-2",
+          "label": "Factory energy check",
+          "hide_card": false,
+          "title": "Factory energy check",
+          "text": "Send us your electricity meter data as a spreadsheet. We show where energy may be wasted, for example at night or at weekends, and what to look at first.",
+          "link_label": "Ask about an energy check →",
+          "link_url": "contact.html"
+        }
+      ]
+    },
+    {
       "id": "cta",
       "label": "Your first RFQ check is free.",
       "hide_section": false,
