@@ -51,29 +51,32 @@
     },
     {
       "id": "more-help",
-      "label": "Need more than an RFQ check?",
+      "label": "We automate your quoting paperwork.",
       "hide_section": false,
-      "eyebrow": "MORE WAYS WE CAN HELP",
-      "title": "Need more than an RFQ check?",
-      "text": "Start with one small job. We agree the work and the price with you first.",
+      "eyebrow": "AFTER THE FREE CHECK",
+      "title": "We automate your quoting paperwork.",
+      "text": "If the check is useful, we can set up a simple system around the email and spreadsheets you already use. We start with one small job and agree the price with you first.",
       "cards": [
         {
           "id": "more-help-card-1",
-          "label": "Quoting paperwork",
+          "label": "Less retyping",
           "hide_card": false,
-          "title": "Quoting paperwork",
-          "text": "We set up a simple system around the way you already work. RFQ details go into your own spreadsheet, and questions for your customer are drafted for you to check.",
-          "link_label": "Ask about quoting paperwork →",
-          "link_url": "contact.html"
+          "title": "Less retyping",
+          "text": "Details from the RFQ email and drawings go into your own quote spreadsheet."
         },
         {
           "id": "more-help-card-2",
-          "label": "Factory energy check",
+          "label": "Questions drafted for you",
           "hide_card": false,
-          "title": "Factory energy check",
-          "text": "Send us your electricity meter data as a spreadsheet. We show where energy may be wasted, for example at night or at weekends, and what to look at first.",
-          "link_label": "Ask about an energy check →",
-          "link_url": "contact.html"
+          "title": "Questions drafted for you",
+          "text": "Missing details become a draft email to your customer. You check it before it is sent."
+        },
+        {
+          "id": "more-help-card-3",
+          "label": "Your estimator stays in charge",
+          "hide_card": false,
+          "title": "Your estimator stays in charge",
+          "text": "Your team checks the details and sets the price. Nothing goes to your customer without your approval."
         }
       ]
     },
